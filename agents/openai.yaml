@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Push Skill"
+  short_description: "Generate Chinese game Push copy."
+  default_prompt: "Generate game Push copy from the local requirements spreadsheet, then export XLSX/CSV and an audit report."
