@@ -39,7 +39,6 @@ Writing persona: use an optimistic, energetic, game-loving young female game-ope
    - Tactics: 福利钩子、新版本/活动、限时紧迫、社交驱动、热点借势.
 6. Export files.
    - XLSX: copy the original workbook and add a result sheet.
-   - CSV: UTF-8 BOM for投放系统兼容.
    - MD: sources/assumptions, selling points, and review table.
    - audit report: word limits, banned platform names, date-risk checks, broken-copy checks.
 7. Run an independent content-quality review.
@@ -105,7 +104,7 @@ Use bundled examples critically: imitate clear hooks, concrete benefits, and nat
 - Copy uses a lively young game-ops voice while staying credible, source-backed, and suitable for Huawei Game Center.
 - No competitor platform names appear in public deliverables.
 - No unverified hard rewards, dates, or exclusivity claims.
-- Length targets are checked: title normally 8-20 characters, body normally 13-22 characters. Shorter/longer copy is acceptable only when it improves completeness and fluency.
+- Length targets are checked: title normally 8-20 characters, body normally 13-22 characters. Shorter/longer copy is acceptable when it improves completeness and fluency.
 - Script audit passes, or any mechanical issues are explicitly reported to the user.
 - A subagent/independent content review has checked publishability and any quality issues have been addressed.
 - Review explicitly considers Huawei Game Center operations goals: download, active playtime, and payment conversion.
